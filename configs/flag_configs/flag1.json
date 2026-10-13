@@ -1,0 +1,10 @@
+{
+    "init_pos": [325, 1225],
+    "init_size": [8, 16],
+    "init_scale": 2,
+    "image_path": "src/assets/flag1.png",
+    "friction": 0.05,
+    "force": 0.2,
+    "force_radius": 3,
+    "hole_location": [0.5, 0.8]
+}

@@ -1,0 +1,20 @@
+{
+    "init_pos": [250, 215],
+    "init_size": [7, 11],
+    "init_scale": 2,
+    "image_path": "src/assets/donk1/standing/donk1.png",
+    "max_speed": 3,
+    "accel": 1.3,
+    "action_freq": 30,
+
+    "angle_sensitivity": 0.08,
+    "power_sensitivity": 0.3,
+    "min_power": 1,
+    "max_power": 16,
+    "arrow_min_scale": 0.5,
+    "arrow_max_scale": 1.3,
+    "arrow_dist": 15,
+    "arrow_location": "src/assets/arrow.png",
+
+    "shoot_arrow_scale": 3
+}

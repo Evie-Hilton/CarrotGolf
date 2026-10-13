@@ -1,0 +1,8 @@
+{
+    "IDs": [
+        {"type": "nothing", "image": "src/assets/tiles/nothing.png"},
+        {"type": "grass", "image": "src/assets/tiles/grass.png"},
+        {"type": "air", "image": "src/assets/tiles/water.png"},
+        {"type": "wall", "image": "src/assets/tiles/wall.png"}
+    ]
+}

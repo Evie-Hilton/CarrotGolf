@@ -1,0 +1,8 @@
+{
+    "init_pos": [250, 250],
+    "init_size": [6, 6],
+    "init_scale": 1,
+    "image_path": "src/assets/balls/ball1.png",
+    "max_speed": 2,
+    "friction": 0.03
+}
