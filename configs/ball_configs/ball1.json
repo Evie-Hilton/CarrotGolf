@@ -1,5 +1,5 @@
 {
-    "init_pos": [250, 250],
+    "init_pos": [250, 225],
     "init_size": [6, 6],
     "init_scale": 1,
     "image_path": "src/assets/balls/ball1.png",

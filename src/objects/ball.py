@@ -20,6 +20,8 @@ class Ball(Sprite):
         self.friction = self.config["friction"]
         self.max_speed = self.config["max_speed"] # just keep track of the maximum speed recorded so far
 
+        self.players = [] # each ball should have a list of players associated with it. 
+
     def update(self): 
         fric = self.vel * (self.friction / self.max_speed)
         self.vel += (self.accel - fric)

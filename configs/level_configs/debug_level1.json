@@ -1,0 +1,8 @@
+{
+    "map": "src/tilemaps/map1.json",
+    "camera": "configs/camera_configs/camera1.json",
+    "new_donk": "configs/donk_configs/donk1.json",
+    "ball": "configs/ball_configs/ball1.json",
+    "flag": "configs/flag_configs/flag1.json",
+    "epsilon": 0.03
+}

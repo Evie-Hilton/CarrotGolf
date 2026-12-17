@@ -11,6 +11,7 @@ class TileMap():
         self.tile_size = tilemap["tile_size"] # the size in pixels of each tile
         self.tileset = self.load_tileset(tilemap["tileset"]) # the definitions of each tile as a dictionary
         self.map = tilemap["data"]
+        self.map_name = tilemap["name"]
         self.image = pygame.Surface(np.asarray(self.size * self.tile_size), pygame.SRCALPHA)
 
         # render the tilemap as an image at startup, so you don't have to redo this computation every frame
